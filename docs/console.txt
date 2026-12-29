@@ -1,0 +1,161 @@
+Hospital directory (amounts in KZT)
+Patient #1 Aida Nur, age 28, diagnosis: Migraine, due: 5000.0
+Patient #2 Arman Bek, age 46, diagnosis: Hypertension, due: 8500.0
+Patient #3 Dana Alim, age 35, diagnosis: Asthma, due: 0.0
+Doctor #4 Sara Karim, Neurology, age 41, salary: 680000.0
+Doctor #5 Timur Asan, Cardiology, age 50, salary: 710000.0
+Doctor #6 Mira Sadyk, Pulmonology, age 37, salary: 620000.0
+First appointment before specialization update:
+2027-03-15 at 09:00, room 201
+  Patient #1 Aida Nur
+  Doctor #4 Sara Karim, Neurology
+Same appointment after update:
+2027-03-15 at 09:00, room 201
+  Patient #1 Aida Nur
+  Doctor #4 Sara Karim, Clinical Neurology
+
+1 Patients   2 Doctors   3 Departments   4 Appointments
+5 Find by ID   6 Add charge   7 Pay bill   8 Change specialization   0 Exit
+Choice:
+Patient #1 Aida Nur, age 28, diagnosis: Migraine, due: 5000.0
+Patient #2 Arman Bek, age 46, diagnosis: Hypertension, due: 8500.0
+Patient #3 Dana Alim, age 35, diagnosis: Asthma, due: 0.0
+
+1 Patients   2 Doctors   3 Departments   4 Appointments
+5 Find by ID   6 Add charge   7 Pay bill   8 Change specialization   0 Exit
+Choice:
+Doctor #4 Sara Karim, Clinical Neurology, age 41, salary: 680000.0
+Doctor #5 Timur Asan, Cardiology, age 50, salary: 710000.0
+Doctor #6 Mira Sadyk, Pulmonology, age 37, salary: 620000.0
+
+1 Patients   2 Doctors   3 Departments   4 Appointments
+5 Find by ID   6 Add charge   7 Pay bill   8 Change specialization   0 Exit
+Choice:
+Department: Neurosciences
+  Doctor #4 Sara Karim, Clinical Neurology
+Department: Internal Medicine
+  Doctor #5 Timur Asan, Cardiology
+  Doctor #6 Mira Sadyk, Pulmonology
+
+1 Patients   2 Doctors   3 Departments   4 Appointments
+5 Find by ID   6 Add charge   7 Pay bill   8 Change specialization   0 Exit
+Choice:
+2027-03-15 at 09:00, room 201
+  Patient #1 Aida Nur
+  Doctor #4 Sara Karim, Clinical Neurology
+2027-03-15 at 10:30, room 305
+  Patient #2 Arman Bek
+  Doctor #5 Timur Asan, Cardiology
+2027-03-16 at 14:00, room 310
+  Patient #3 Dana Alim
+  Doctor #6 Mira Sadyk, Pulmonology
+
+1 Patients   2 Doctors   3 Departments   4 Appointments
+5 Find by ID   6 Add charge   7 Pay bill   8 Change specialization   0 Exit
+Choice:
+Enter person ID:
+Patient #2 Arman Bek, age 46, diagnosis: Hypertension, due: 8500.0
+
+1 Patients   2 Doctors   3 Departments   4 Appointments
+5 Find by ID   6 Add charge   7 Pay bill   8 Change specialization   0 Exit
+Choice:
+Enter person ID:
+Amount in KZT (use a decimal point):
+Success. Balance: 7000.0
+
+1 Patients   2 Doctors   3 Departments   4 Appointments
+5 Find by ID   6 Add charge   7 Pay bill   8 Change specialization   0 Exit
+Choice:
+Enter person ID:
+Amount in KZT (use a decimal point):
+Success. Balance: 4000.0
+
+1 Patients   2 Doctors   3 Departments   4 Appointments
+5 Find by ID   6 Add charge   7 Pay bill   8 Change specialization   0 Exit
+Choice:
+Enter person ID:
+Amount in KZT (use a decimal point):
+Rejected. Balance: 4000.0
+
+1 Patients   2 Doctors   3 Departments   4 Appointments
+5 Find by ID   6 Add charge   7 Pay bill   8 Change specialization   0 Exit
+Choice:
+Enter person ID:
+Amount in KZT (use a decimal point):
+Rejected. Balance: 4000.0
+
+1 Patients   2 Doctors   3 Departments   4 Appointments
+5 Find by ID   6 Add charge   7 Pay bill   8 Change specialization   0 Exit
+Choice:
+Enter person ID:
+Amount in KZT (use a decimal point):
+Rejected. Balance: 4000.0
+
+1 Patients   2 Doctors   3 Departments   4 Appointments
+5 Find by ID   6 Add charge   7 Pay bill   8 Change specialization   0 Exit
+Choice:
+Enter person ID:
+Amount in KZT (use a decimal point):
+Rejected. Balance: 4000.0
+
+1 Patients   2 Doctors   3 Departments   4 Appointments
+5 Find by ID   6 Add charge   7 Pay bill   8 Change specialization   0 Exit
+Choice:
+Enter person ID:
+Amount in KZT (use a decimal point):
+Rejected. Balance: 4000.0
+
+1 Patients   2 Doctors   3 Departments   4 Appointments
+5 Find by ID   6 Add charge   7 Pay bill   8 Change specialization   0 Exit
+Choice:
+Enter person ID:
+Amount in KZT (use a decimal point):
+Invalid amount.
+
+1 Patients   2 Doctors   3 Departments   4 Appointments
+5 Find by ID   6 Add charge   7 Pay bill   8 Change specialization   0 Exit
+Choice:
+Enter person ID:
+New specialization:
+Specialization updated.
+
+1 Patients   2 Doctors   3 Departments   4 Appointments
+5 Find by ID   6 Add charge   7 Pay bill   8 Change specialization   0 Exit
+Choice:
+2027-03-15 at 09:00, room 201
+  Patient #1 Aida Nur
+  Doctor #4 Sara Karim, Cardiology
+2027-03-15 at 10:30, room 305
+  Patient #2 Arman Bek
+  Doctor #5 Timur Asan, Cardiology
+2027-03-16 at 14:00, room 310
+  Patient #3 Dana Alim
+  Doctor #6 Mira Sadyk, Pulmonology
+
+1 Patients   2 Doctors   3 Departments   4 Appointments
+5 Find by ID   6 Add charge   7 Pay bill   8 Change specialization   0 Exit
+Choice:
+Enter person ID:
+Unknown ID.
+
+1 Patients   2 Doctors   3 Departments   4 Appointments
+5 Find by ID   6 Add charge   7 Pay bill   8 Change specialization   0 Exit
+Choice:
+Invalid choice. Enter 0 to 8.
+
+1 Patients   2 Doctors   3 Departments   4 Appointments
+5 Find by ID   6 Add charge   7 Pay bill   8 Change specialization   0 Exit
+Choice:
+Enter person ID:
+Select a patient ID.
+
+1 Patients   2 Doctors   3 Departments   4 Appointments
+5 Find by ID   6 Add charge   7 Pay bill   8 Change specialization   0 Exit
+Choice:
+Enter person ID:
+Select a doctor ID.
+
+1 Patients   2 Doctors   3 Departments   4 Appointments
+5 Find by ID   6 Add charge   7 Pay bill   8 Change specialization   0 Exit
+Choice:
+Goodbye.

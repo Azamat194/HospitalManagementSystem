@@ -1,0 +1,14 @@
+PASS shared IDs 1, 2, 3, 4
+PASS safe constructor defaults
+PASS invalid setters preserve values
+PASS charge 7000
+PASS payment 4000
+PASS reject 0.0
+PASS reject -1.0
+PASS reject NaN
+PASS reject Infinity
+PASS reject -Infinity
+PASS overpayment rejected
+PASS exact payment
+PASS overflow rejected
+PASS blank details
